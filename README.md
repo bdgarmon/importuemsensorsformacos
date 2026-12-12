@@ -3,7 +3,9 @@
 This script can be run on macOS to import sensors into Workspace ONE UEM using oAUTH
 
 Save the script file locally. Nothing to edit in the script directly.
-Copy all of your UEM sensors into a directory
+
+Copy all of your UEM sensors into a directory.
+
 In the UEM Console Configurations page open oAuth and generate a new oAuth Token and Secret. Copy it to your scratch pad. The oAuth token will be used in the command line for "--client-id"
 
 On macOS in Terminal replace 1234 below with the Client Secret and run:
