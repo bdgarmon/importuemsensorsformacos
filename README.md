@@ -1,4 +1,5 @@
-# importuemsensorsformacos
+# Import UEM Sensors on macOS
+
 This script can be run on macOS to import sensors into Workspace ONE UEM using oAUTH
 
 Save the script file locally. Nothing to edit in the script directly.
